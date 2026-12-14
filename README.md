@@ -1,65 +1,86 @@
 # E-Commerce Sales Analytics
 
 ## Project Overview
-An end-to-end data analytics project using the Brazilian Olist E-Commerce dataset to analyse sales performance, customer behaviour, product performance and operational efficiency.
 
-## Tech Stack
-- MySQL
-- Python
-- Pandas, NumPy
-- Matplotlib, Seaborn
-- Jupyter Notebook
-- Power BI (In Progress)
-- Git & GitHub
+An end-to-end data analytics project using MySQL, Python and Power BI to analyse Brazilian e-commerce data, identify sales trends, understand customer behaviour and evaluate business performance.
+
+## Tools and Technologies
+
+- **MySQL:** Data quality checks, joins, aggregations and business analysis
+- **Python:** Exploratory data analysis and customer segmentation
+- **Pandas & NumPy:** Data manipulation and statistical analysis
+- **Matplotlib & Seaborn:** Data visualisation
+- **Power BI:** Interactive dashboard and DAX measures
+- **GitHub:** Version control and project documentation
 
 ## Dataset
-Brazilian E-Commerce Public Dataset by Olist, containing approximately 100,000 orders across 9 interconnected tables.
+
+Olist Brazilian E-Commerce Public Dataset containing approximately 99,000 orders and over 1 million geolocation records.
+
+The dataset includes nine relational tables covering customers, orders, products, sellers, payments, reviews and geographical information.
 
 ## SQL Analysis
-- Database creation and data importing
-- Data quality checks and validation
-- Missing values and duplicate detection
-- Revenue and monthly sales analysis
-- Month-over-month revenue growth
-- Average order value (AOV)
-- Product and category performance
+
+- Data quality and missing value checks
+- Monthly revenue and sales growth
+- Average order value
+- Product category performance
 - Customer retention and repeat purchases
 - Seller performance
 - Payment method analysis
-- Delivery performance and customer satisfaction
+- Delivery performance
+- Customer satisfaction analysis
 
 ## Python Exploratory Data Analysis
+
 - Product price distribution
-- Outlier detection using IQR
+- Outlier detection using the IQR method
 - Correlation analysis
 - Customer purchasing patterns
-- RFM customer segmentation
-- Data visualisation using Matplotlib and Seaborn
+- RFM customer segmentation using Recency, Frequency and Monetary value
 
-## RFM Customer Segmentation
-Customers are segmented using Recency, Frequency and Monetary metrics into:
-- Loyal Customers
-- High-Value Customers
-- Potential Loyalists
-- Inactive Customers
-- Regular Customers
+## Dashboard Preview
 
-## Key Business Insights
-- Delivered orders generated approximately R$13.22 million in product revenue, excluding freight.
-- Average delivered order value was approximately R$137.04.
-- Approximately 3% of customers were repeat buyers among delivered-order customers.
+![Power BI Dashboard](powerbi/dashboard_preview.png)
 
 ## Power BI Dashboard
-In progress. Planned dashboard pages include executive overview, product and seller analysis, customer analysis, and payment and delivery performance.
 
-## Project Status
-- [x] Database Setup
-- [x] SQL Data Quality Checks
-- [x] SQL Business Analysis
-- [x] Python Exploratory Data Analysis
-- [x] RFM Customer Segmentation
-- [ ] Power BI Dashboard
-- [ ] Final Documentation
+Developed an interactive dashboard featuring:
+
+### Key Performance Indicators
+
+- Total Revenue: R$13.22 Million
+- Delivered Orders: Approximately 96,000
+- Average Order Value: R$137.04
+
+### Visualisations
+
+- Monthly Revenue Trend
+- Top Product Categories by Revenue
+- Revenue by Customer State
+- Orders by Payment Method
+
+### Interactive Features
+
+- Year filter
+- Customer state filter
+- Dynamic KPI cards
+- Cross-filtering between visualisations
+- Relational data modelling
+- DAX measures
+
+## Key Business Insights
+
+- Revenue demonstrated substantial growth throughout 2017.
+- São Paulo emerged as the highest revenue-generating state.
+- Credit cards were the most commonly used payment method.
+- Product prices exhibited a right-skewed distribution.
+- Approximately 3% of delivered-order customers made repeat purchases, highlighting potential customer retention opportunities.
+
+## Project Outcome
+
+This project demonstrates the complete data analytics lifecycle, from database preparation and data quality assessment to exploratory analysis, customer segmentation and interactive business intelligence reporting.
 
 ## Dataset Source
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Olist Brazilian E-Commerce Public Dataset — Kaggle.
